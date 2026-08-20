@@ -1,28 +1,41 @@
-# 🟣 Simple Log Anomaly Detector (Purple Team Project)
+# 🟣 Log Anomaly Detector (Purple Team Security Tool)
 
-This project demonstrates a basic purple team concept by analyzing authentication logs to detect suspicious login behavior such as brute-force attempts.
+An automated log analysis and anomaly detection tool built with Python to analyze authentication logs, detect brute-force attempts, credential stuffing patterns, and flag suspicious IP addresses for security monitoring and incident response.
 
-##  What It Does
-- Reads authentication logs
-- Counts failed login attempts per IP address
-- Flags IPs that exceed a defined threshold
+## 🚀 Features
 
-##  Red Team View
-Multiple failed logins may indicate:
-- Brute-force attacks
-- Credential stuffing
+- **Automated Log Parsing**: Reads and parses standard Linux authentication log format (`auth.log`).
+- **Threshold-Based Anomaly Detection**: Tracks failed login frequency per IP address against customizable security thresholds.
+- **Purple Team Visibility**: Bridging Red Team attack behavior simulation with Blue Team detection analytics.
+- **Incident Response Artifacts**: Exports structured anomaly flags for SIEM integration or manual security auditing.
 
-##  Blue Team View
-- Log monitoring
-- Early attack detection
-- Incident investigation
+## 📁 Repository Structure
 
-##  Tech Stack
-- Python 3
-- Log analysis
-- Basic anomaly detection logic
+```
+Log-Anomaly-Detector/
+├── detector.py          # Core anomaly detection & log parsing logic
+├── sample_auth.log      # Sample authentication log dataset
+├── output.txt           # Detection output log
+├── LICENSE              # Open source license
+└── README.md            # Documentation
+```
 
-##  How to Run
+## 🛠️ Usage
+
 ```bash
-python detector.py
+# Clone the repository
+git clone https://github.com/gauthamram57/Log-Anomaly-Detector.git
+cd Log-Anomaly-Detector
 
+# Run anomaly detector
+python3 detector.py
+```
+
+## 🛡️ Detection Logic
+
+- **Red Team Perspective**: Identifies patterns matching brute-force attempts, dictionary attacks, and credential stuffing.
+- **Blue Team Perspective**: Enables real-time log ingestion, threshold alerting, and IP reputation tracking.
+
+## 📜 License
+
+This project is licensed under the [MIT License](LICENSE).
